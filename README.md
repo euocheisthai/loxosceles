@@ -10,4 +10,4 @@ Current status could be described as "everything but the business logic is ready
 
 ## local deployment
 
-k8s manifests are [over there](https://github.com/euocheisthai/lab/tree/master/cluster/loxosceles), bar the secret.
+k8s manifests are in the lab link tba
